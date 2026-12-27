@@ -1,0 +1,9 @@
+node_modules
+dist
+data
+deploy/data
+.env
+*.log
+.git
+*.zip
+_agent_tmp*

@@ -1,0 +1,32 @@
+# 依赖与构建产物
+node_modules/
+dist/
+coverage/
+*.tsbuildinfo
+
+# 环境变量与本机密钥
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.crt
+
+# 数据、附件与备份
+data/
+deploy/data/
+uploads/
+backups/
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.db
+*.zip
+*.log
+
+# 本机临时文件
+_agent_tmp*/
+.agent_tmp*/
+.DS_Store
+Thumbs.db

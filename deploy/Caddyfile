@@ -1,0 +1,9 @@
+{$APP_DOMAIN} {
+	encode zstd gzip
+	header Strict-Transport-Security "max-age=15552000"
+
+	reverse_proxy app:3000 {
+		# 用真实来源 IP 覆盖 X-Forwarded-For，避免登录限流被伪造请求头绕过。
+		header_up X-Forwarded-For {remote_host}
+	}
+}
